@@ -5,6 +5,8 @@ Aplicación web tipo "mini tienda" con arquitectura de microfrontends, API REST 
 ---
 
 ## Estructura del proyecto
+
+```
 mini-tienda/
 ├── backend/
 │   ├── index.js                  ← Servidor Express principal
@@ -64,9 +66,9 @@ mini-tienda/
 ```bash
 cd backend
 npm install
-npm run dev  
+npm run dev
 # ó
-npm start     
+npm start
 ```
 
 Verificar que funciona:
